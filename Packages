@@ -12,3 +12,17 @@ SHA512: 11e88ad5baeefbe32b72a1c6061ffadfc0283f899e6f9ed5c08ba76069a994da9a53c456
 Description: Aion OS EDU — applis et réglages d'Aion
  Menu Démarrer, Paramètres, GateLab, Docteur, temps d'écran… (mise à jour à distance).
 
+Package: aion-os-edu
+Architecture: amd64
+Version: 2026.12.06.2324
+Maintainer: AION EDU
+Depends: python3, python3-gi
+Filename: ./aion-os-edu_2026.12.06.2324_amd64.deb
+Size: 952124
+MD5sum: cd67acd47ed5dbbecdf981d18c483a30
+SHA1: 4f28897dec674290a392c221967a8133f3e3b366
+SHA256: 4185bbb46504858ece495f6aa667747f558c4073a8d82fd47c79b66210fee750
+SHA512: bc1dcf08fc578b57f8ed1241d1e3b518cb72af5f9f0c6fc065dd2a88c12ee678d0693d152787609eaba959ffdb2fa1a384078dd850159f14cab90a3a533432d2
+Description: AION EDU — applis et réglages d'Aion
+ Menu Démarrer, Paramètres, GateLab, Benchmark, temps d'écran… (mise à jour à distance).
+
