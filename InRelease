@@ -2,30 +2,30 @@
 Hash: SHA512
 
 Codename: aion
-Date: Sun, 06 Dec 2026 23:24:02 +0000
+Date: Mon, 07 Dec 2026 22:40:48 +0000
 Label: Aion
 Origin: Aion
 Suite: stable
 MD5Sum:
- ae71db100ef18387ed741dbb46db49fe             1259 Packages
- 2217c629a5eb1880ba998b9fa63258de              696 Packages.gz
- 8e89cfcad59a1db526d65e252604e0b7               92 Release
+ d24070d6dd9c3a15fad553315814b99d             1886 Packages
+ bb50fed918d9bc330267b35558f12199              884 Packages.gz
+ bb89e0722b79b5820616d09c48f0f750               92 Release
 SHA1:
- 0145c1ff9f4651be8c82c470b6111cf641a69bf5             1259 Packages
- e63c989728b5877813cd31bf510155d4678599b5              696 Packages.gz
- 620e9df964ad9d1f9aa32bba1068be6410cc81ed               92 Release
+ 7a6853eaa91b81481af74f425e43ecaa095d4824             1886 Packages
+ 4d6189aa1792f28f441b7bec90d7f947b3b3fac1              884 Packages.gz
+ d55e8ef6b9f91047c988f0bc8a7c38b73122ac84               92 Release
 SHA256:
- ec6d441319c836831a7903198c92b40a2a7f935519280f47110e8a5e696a3260             1259 Packages
- 5b83f6712f24f0616ec9b8ead4429cab0e89915254552528f819b4024ca0e761              696 Packages.gz
- e4f2c5cdac9413b56660f7b92c5e16aa9f300c49e8cce409438581efc998de98               92 Release
+ e8bbd1974169f377af5c8b0ee59a31af2f7c6c3b88d4808c94be638b1ee85164             1886 Packages
+ add0eb9b51b5764756e50ce2df3f17d04ce91e56cc7d8c068c2f448468300c85              884 Packages.gz
+ 0c671592563486c4facf9f258b38a4dc7f45e2a4e90a1208434e057d2f67e10b               92 Release
 SHA512:
- 697083909df42956728b86f7bbffa11954eb305515adde74568dcb394c96f0cf297e4e72ab737a1849f9130b1058a8f9f7bf64bf45377692e4edf82b2da87a2b             1259 Packages
- 2b58dab5b9ed28c07ab95011c1a81de034afd05c64043008cc4c01c7beaf695cccf95b489b3574b574a1c8c4149df2f3ab902c675bbcab0dd2c548cac709bfa8              696 Packages.gz
- 9e251fe518b44af457c907a47a107519e9f9f3793f7767e21c067c59c44e44b529697deb445c9bf67c7d5c31cac660d255ae6d7d9ece64473f1e94330c1b9f3a               92 Release
+ 8319bf2c321eff5b44c21d897f90e28ce7bfb1e3b640adf3ec1b213e4ff353b4abe0f1546925ee88fb4d5a9e0b6eaa91b48e40a8324591c7c5477706656cf8cc             1886 Packages
+ 9663875c097a3cb52b87c6ef21760789ba5e42fbc694d357f9522f4850204c3c7cf2d7745ff65cce8677ec2b9bd290cc1204162b87a4b7953412f8144d5e39bc              884 Packages.gz
+ 89de93f5668779b971362db846180ede1290e049a3cbf16c0f8fdb4f64ea834a4386afe68b7acbba44c686a15248defee7a87ea86b2e439336881f514eab29e6               92 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQTmgHAEY95oNf6ct7zx0eiELSXgwUCaxXukgAKCRDzx0eiELSX
-g+fhAQCsvFVIk0rF+er3gK6ClXu243fuNYmhgVayV/hgcCA5AwD/cQLnYx9wc/QF
-ByDNEWuskKzQh/tMTp2klV4KCg3RBQc=
-=m1nF
+iHUEARYKAB0WIQQTmgHAEY95oNf6ct7zx0eiELSXgwUCaxc18AAKCRDzx0eiELSX
+gxSqAP4w9/t4wdzp+dEHfjbeBxg+3DojAVnPKlz4nmivBmlakgD+LyV0LpQXDvmO
+dr82rqMf+TfMl5onoe3xKw/K9RvEUQ4=
+=jjhz
 -----END PGP SIGNATURE-----
